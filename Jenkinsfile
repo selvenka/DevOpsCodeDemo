@@ -6,7 +6,7 @@ pipeline{
     }
 	agent any
       stages{
-           stage('Checkout  code'){
+           stage('Checkout these code'){
 	    
                steps{
 		 echo 'cloning the repo'
