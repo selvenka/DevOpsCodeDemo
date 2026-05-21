@@ -18,7 +18,7 @@ pipeline{
                 sh 'mvn compile'
             }
         }
-         stage('Test all the Code'){
+         stage('Test all these Code'){
            
             steps{
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE'){
